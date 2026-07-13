@@ -42,7 +42,7 @@
     "playwright": "^1.60.0",
     "postcss": "^8.5.15",
     "tailwindcss": "^4.3.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "url": "^0.11.4",
     "vite": "^8.0.14",
     "vitest": "^4.1.7"
